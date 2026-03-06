@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HACK SYSTEM PRO</title>
+
+<style>
+
+:root{
+--main-red:#ff003c;
+--glass-black:rgba(0,0,0,0.65);
+}
+
+html,body{
+margin:0;
+padding:0;
+width:100%;
+height:100%;
+background:#000;
+font-family:'Segoe UI',sans-serif;
+overflow:hidden;
+}
+
+/* الخلفية */
+
+.background-container{
+position:fixed;
+inset:0;
+z-index:-3;
+}
+
+.background-container img{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(0.35) contrast(1.3);
+}
+
+/* المطر الأحمر */
+
+#redSnow{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:1;
+}
+
+/* طبقة الظل */
+
+.overlay{
+position:fixed;
+inset:0;
+background:radial-gradient(circle,transparent 20%,#000 100%);
+z-index:-1;
+}
+
+/* شاشة البداية */
+
+#welcome-screen{
+position:fixed;
+inset:0;
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+transition:0.5s;
+}
+
+.welcome-box{
+background:#111;
+border:2px solid var(--main-red);
+padding:35px;
+border-radius:20px;
+text-align:center;
+position:relative;
+box-shadow:0 0 25px var(--main-red);
+}
+
+.close-icon{
+position:absolute;
+top:5px;
+right:12px;
+font-size:30px;
+color:var(--main-red);
+cursor:pointer;
+}
+
+/* الواجهة */
+
+#mainUI{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+}
+
+/* الكارد */
+
+.hack-card{
+background:var(--glass-black);
+border:2px solid var(--main-red);
+padding:30px;
+border-radius:20px;
+text-align:center;
+backdrop-filter:blur(10px);
+box-shadow:0 0 30px rgba(255,0,0,0.5);
+width:80%;
+max-width:320px;
+}
+
+.hack-title{
+color:var(--main-red);
+margin-bottom:15px;
+font-weight:bold;
+}
+
+.code-area{
+background:#000;
+padding:15px;
+border:1px dashed var(--main-red);
+border-radius:10px;
+color:#fff;
+margin-bottom:20px;
+font-family:monospace;
+font-size:1.1rem;
+}
+
+.copy-btn{
+background:var(--main-red);
+color:white;
+border:none;
+padding:12px;
+width:100%;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* تلغرام */
+
+#tg-drag{
+position:fixed;
+bottom:30px;
+left:30px;
+width:60px;
+height:60px;
+background:#24A1DE;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+box-shadow:0 0 15px #24A1DE;
+z-index:999;
+touch-action:none;
+}
+
+#tg-drag svg{
+width:35px;
+fill:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="background-container">
+<img src="https://c.top4top.io/p_371763wpt1.jpg">
+</div>
+
+<canvas id="redSnow"></canvas>
+
+<div class="overlay"></div>
+
+<audio id="audioPlayer" loop>
+<source src="https://j.top4top.io/m_3717z4p8n0.mp3" type="audio/mpeg">
+</audio>
+
+<div id="welcome-screen">
+
+<div class="welcome-box">
+
+<span class="close-icon" onclick="launchSite()">×</span>
+
+<h2 style="color:#fff;">AL KAABI Key @OOWCN</h2>
+
+<p style="color:#888;">اضغط علامت ❌  للستمرار</p>
+
+</div>
+
+</div>
+
+<div id="mainUI">
+
+<div class="hack-card">
+
+<div class="hack-title">كود الهاك اضغط ☠️للنسخ</div>
+
+<div class="code-area" id="myCode">KABIMODSAAM</div>
+
+<button class="copy-btn" onclick="copyText()">الكود نسخ</button>
+
+</div>
+
+</div>
+
+<div id="tg-drag">
+
+<a href="https://t.me/VV_PBB/40" target="_blank">
+
+<svg viewBox="0 0 24 24">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 
+10-4.48 10-10S17.52 2 12 2zm4.64 
+6.8c-.15 1.58-.8 5.42-1.13 
+7.19-.14.75-.42 1-.68 
+1.03-.58.05-1.02-.38-1.58-.75
+-.88-.58-1.38-.94-2.23-1.5
+-.99-.65-.35-1.01.22-1.59
+.15-.15 2.71-2.48 2.76-2.69
+.01-.03.01-.14-.07-.2
+-.08-.06-.19-.04-.27-.02
+-.12.02-1.96 1.25-5.54 
+3.69-.52.35-1 .53-1.42.52
+-.47-.01-1.37-.26-2.03-.48
+-.82-.27-1.47-.42-1.42-.88
+.03-.24.36-.49 1-.74
+3.88-1.69 6.46-2.82 7.76-3.39
+3.67-1.59 4.43-1.87 4.93-1.88
+.11 0 .35.02.5.14
+.13.1.17.24.19.34
+.02.06.02.2.01.3z"/>
+</svg>
+
+</a>
+
+</div>
+
+<script>
+
+/* تشغيل الموقع */
+
+function launchSite(){
+
+document.getElementById('welcome-screen').style.opacity='0';
+
+setTimeout(()=>{
+
+document.getElementById('welcome-screen').style.display='none';
+document.getElementById('mainUI').style.display='flex';
+
+},500);
+
+/* تشغيل الصوت */
+
+let audio=document.getElementById("audioPlayer");
+audio.play().catch(()=>{});
+
+}
+
+/* نسخ الكود */
+
+function copyText(){
+
+navigator.clipboard.writeText(
+document.getElementById('myCode').innerText
+);
+
+alert("تم النسخ");
+
+}
+
+/* المطر الأحمر */
+
+const canvas=document.getElementById("redSnow");
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let particles=[];
+
+for(let i=0;i<120;i++){
+
+particles.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+size:Math.random()*3+1,
+speed:Math.random()*1+0.5
+});
+
+}
+
+function draw(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);            
+
+ctx.fillStyle="rgba(255,0,0,0.8)";
+
+particles.forEach(p=>{
+
+ctx.beginPath();
+ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+ctx.fill();
+
+p.y+=p.speed;
+
+if(p.y>canvas.height){
+
+p.y=-10;
+p.x=Math.random()*canvas.width;
+
+}
+
+});
+
+requestAnimationFrame(draw);
+
+}
+
+draw();
+
+/* تحريك زر التلغرام */
+
+const tg=document.getElementById("tg-drag");
+
+let active=false,currentX,currentY,initialX,initialY,xOffset=0,yOffset=0;
+
+function dragStart(e){
+
+initialX=(e.type==="touchstart"?e.touches[0].clientX:e.clientX)-xOffset;
+initialY=(e.type==="touchstart"?e.touches[0].clientY:e.clientY)-yOffset;
+
+if(e.target===tg||tg.contains(e.target)) active=true;
+
+}
+
+function dragEnd(){
+
+initialX=currentX;
+initialY=currentY;
+active=false;
+
+}
+
+function drag(e){
+
+if(active){
+
+e.preventDefault();
+
+currentX=(e.type==="touchmove"?e.touches[0].clientX:e.clientX)-initialX;
+currentY=(e.type==="touchmove"?e.touches[0].clientY:e.clientY)-initialY;
+
+xOffset=currentX;
+yOffset=currentY;
+
+tg.style.transform=`translate3d(${currentX}px, ${currentY}px, 0)`;
+
+}
+
+}
+
+document.addEventListener("touchstart",dragStart,false);
+document.addEventListener("touchend",dragEnd,false);
+document.addEventListener("touchmove",drag,false);
+
+document.addEventListener("mousedown",dragStart,false);
+document.addEventListener("mouseup",dragEnd,false);
+document.addEventListener("mousemove",drag,false);
+
+</script>
+
+</body>
+</html>
+
+
+
+
